@@ -94,3 +94,7 @@ Any redistributed modifications must remain open source.
 <div align="center">
 
 </div>
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
